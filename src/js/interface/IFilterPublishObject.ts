@@ -1,4 +1,4 @@
 export interface IFilterPublishObject {
-    class: string;
-    params: number[]
+    "class": string;
+    "params": number[]
 }

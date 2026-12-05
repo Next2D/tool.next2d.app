@@ -1,6 +1,6 @@
 export interface IShortcutViewObject
 {
-    defaultKey: string,
-    customKey: string,
-    text: string
+    "defaultKey": string,
+    "customKey": string,
+    "text": string
 }

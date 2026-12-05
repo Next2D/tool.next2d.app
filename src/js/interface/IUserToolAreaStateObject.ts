@@ -1,6 +1,6 @@
 export interface IUserToolAreaStateObject
 {
-    state: "fixed" | "move";
-    offsetLeft: number;
-    offsetTop: number;
+    "state": "fixed" | "move";
+    "offsetLeft": number;
+    "offsetTop": number;
 }

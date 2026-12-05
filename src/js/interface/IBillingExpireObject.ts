@@ -1,3 +1,3 @@
 export interface IBillingExpireObject {
-    expire: string
+    "expire": string
 }

@@ -8,16 +8,16 @@ import type { IHistoryObject } from "./IHistoryObject";
 
 export interface IWorkSpaceSaveObject
 {
-    version: number;
-    id: number;
-    name: string;
-    stage: IStageObject;
-    libraries: IInstanceSaveObject[];
-    plugins: string[];
-    historyIndex: number;
-    histories: IHistoryObject[];
-    tool?: IUserToolAreaStateObject;
-    timeline?: IUserTimelineAreaStateObject;
-    property?: IUserPropertyAreaStateObject
-    controller?: IUserControllerAreaStateObject
+    "version": number;
+    "id": number;
+    "name": string;
+    "stage": IStageObject;
+    "libraries": IInstanceSaveObject[];
+    "plugins": string[];
+    "historyIndex": number;
+    "histories": IHistoryObject[];
+    "tool"?: IUserToolAreaStateObject;
+    "timeline"?: IUserTimelineAreaStateObject;
+    "property"?: IUserPropertyAreaStateObject
+    "controller"?: IUserControllerAreaStateObject
 }

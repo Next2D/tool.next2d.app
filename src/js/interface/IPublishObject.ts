@@ -5,8 +5,8 @@ import type { IShapePublishJson } from "./IShapePublishJson";
 import type { IStageObject } from "./IStageObject";
 
 export interface IPublishObject {
-    stage: IStageObject;
-    characters: Array<IMovieClipPublishJson | IBitmapPublishJson | IVideoPublishJson | IShapePublishJson>;
-    type: "json";
-    symbols: Array<[string, number]>;
+    "stage": IStageObject;
+    "characters": Array<IMovieClipPublishJson | IBitmapPublishJson | IVideoPublishJson | IShapePublishJson>;
+    "type": "json";
+    "symbols": Array<[string, number]>;
 }

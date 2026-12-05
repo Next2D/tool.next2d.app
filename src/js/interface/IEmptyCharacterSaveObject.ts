@@ -1,4 +1,4 @@
 export interface IEmptyCharacterSaveObject {
-    startFrame: number;
-    endFrame: number;
+    "startFrame": number;
+    "endFrame": number;
 }

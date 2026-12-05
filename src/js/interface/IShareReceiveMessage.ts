@@ -1,7 +1,7 @@
 export interface IShareReceiveMessage
 {
-    roomId: string;
-    historyCommand: number;
-    data: any[];
-    command: string;
+    "roomId": string;
+    "historyCommand": number;
+    "data": any[];
+    "command": string;
 }

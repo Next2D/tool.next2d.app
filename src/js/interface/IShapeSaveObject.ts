@@ -3,7 +3,7 @@ import type { IInstanceObject } from "./IInstanceObject";
 
 export interface IShapeSaveObject extends IInstanceObject
 {
-    inBitmap?: boolean;
-    recodes?: any[];
-    bounds?: IBounds;
+    "inBitmap"?: boolean;
+    "recodes"?: any[];
+    "bounds"?: IBounds;
 }

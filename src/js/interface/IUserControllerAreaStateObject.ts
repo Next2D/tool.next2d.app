@@ -1,4 +1,4 @@
 export interface IUserControllerAreaStateObject
 {
-    width: number;
+    "width": number;
 }

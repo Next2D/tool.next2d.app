@@ -3,5 +3,5 @@ import type { IInstanceObject } from "./IInstanceObject";
 
 export interface ITextSaveObject extends IInstanceObject
 {
-    bounds?: IBounds;
+    "bounds"?: IBounds;
 }

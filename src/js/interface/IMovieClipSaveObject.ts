@@ -6,12 +6,12 @@ import type { IInstanceObject } from "./IInstanceObject";
 
 export interface IMovieClipSaveObject extends IInstanceObject
 {
-    folderId?: number;
-    currentFrame?: number;
-    layers?: ILayerSaveObject[];
-    labels?: ILabelSaveObject[];
-    sounds?: IMovieClipSoundSaveObject[];
-    actions?: IActionSaveObject[];
-    scrollX?: number;
-    scrollY?: number;
+    "folderId"?: number;
+    "currentFrame"?: number;
+    "layers"?: ILayerSaveObject[];
+    "labels"?: ILabelSaveObject[];
+    "sounds"?: IMovieClipSoundSaveObject[];
+    "actions"?: IActionSaveObject[];
+    "scrollX"?: number;
+    "scrollY"?: number;
 }

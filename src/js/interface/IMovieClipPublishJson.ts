@@ -8,14 +8,14 @@ import type { ISoundPublishObject } from "./ISoundPublishObject";
 
 export interface IMovieClipPublishJson
 {
-    symbol?: string;
-    extends: string;
-    totalFrame: number;
-    dictionary: ICharacterPublishObject[];
-    controller: IControllerPublishObject;
-    placeObjects: IPlaceObject[];
-    placeMap: IPlaceObjectMap;
-    actions?: IActionSaveObject[];
-    sounds?: ISoundPublishObject[];
-    labels?: ILabelSaveObject[];
+    "symbol"?: string;
+    "extends": string;
+    "totalFrame": number;
+    "dictionary": ICharacterPublishObject[];
+    "controller": IControllerPublishObject;
+    "placeObjects": IPlaceObject[];
+    "placeMap": IPlaceObjectMap;
+    "actions"?: IActionSaveObject[];
+    "sounds"?: ISoundPublishObject[];
+    "labels"?: ILabelSaveObject[];
 }
